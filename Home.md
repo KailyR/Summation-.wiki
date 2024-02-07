@@ -93,7 +93,7 @@ usethis::use_data(x)
 ```
 
 
-### Examples of how to use the functions are demonstrated below:
+__Examples of how to use the functions are demonstrated below:__
 
 ```{r}
 require(Summation)
