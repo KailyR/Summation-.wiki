@@ -11,7 +11,7 @@ Summation is defined as an addition of a sequence of numbers. It is commonly use
 
 The variation of data tells someone how spread out the data is and how close the data points are to the mean. The population variance is used when someone does have all the available data and the sample variance is used when someone does not. 
 
-The motivation behind creating this package is so that someone can quickly calculate those two formulas. Additionally, I added the function `summ()` where someone can construct their own summation formula. It skips the set where someone assigns a set of integers to 'i' and it results in one line of code. 
+The motivation behind creating this package is so that someone can quickly calculate those two formulas. Additionally, I added the function `summ()` where someone can construct their own summation formula. It skips the step where someone assigns a set of integers to 'i' and it results in one line of code. 
 
 
 ### Methods 
