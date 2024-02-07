@@ -93,14 +93,7 @@ usethis::use_data(x)
 ```
 
 
-
-### Results
-
-In order to test the functions `varsam()` and `varpop()`, I tested the two ways the functions can be used. First I typed in 1 through 7. Secondly, I used the dataset called `x` which is included in this package. For the test the `summ()` function, I typed in 1 through 8 and put in the equation in quotations.
-
-I tested each function by typing the code that calculates the summation equation without the function. I then used the `test_that()` function to see if the function would get the same result. The results were the same.
-
-The outputs of the functions are demonstrated below:
+### Examples of how to use the functions are demonstrated below:
 
 ```{r}
 require(Summation)
@@ -131,8 +124,6 @@ varsam(x)
 summ(1:8,'2^i/i^2 + 3^i/i^3 + 4^i/i^4')
 ```
 
-### Conclusion
 
-The functions `summ()`, `varsam()`, and `varpop()`  simplify the code that is used to calculate formulas. My future work will be on creating more packages that simplify equations or formulas that statisticians commonly use. I also would like to create functions that are compatible with complex datasets. 
 
 
